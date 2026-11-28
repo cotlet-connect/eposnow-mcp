@@ -104,6 +104,78 @@ python3 eposnow_agent.py tools     # list Cotlet.dev tools
 python3 eposnow_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in Epos Now
+
+These are real jobs Epos Now users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in Epos Now account.
+
+### End of day and the books
+
+#### Can ChatGPT or Claude pull the Epos Now end of day report for each site and put the totals in my sheet for the bookkeeper?
+
+Yes. Epos Now's Bookkeeping report is made for your accountant, but it is one report at a time. With Cotlet, your agent opens End of Day in your signed-in Back Office for each site and adds sales, cash, card and VAT as one row per site. Nothing is added until you say yes.
+
+Ask your agent: "Pull yesterday's End of Day report for each Epos Now site and put sales, cash, card and VAT in my sheet, one row per site."
+
+As an API endpoint: Yes. Save the End of Day read as an endpoint in Cotlet and call it every morning from n8n, Make, Zapier or a script to fill the sheet.
+
+#### Can AI check my Epos Now sales against QuickBooks or Xero and list the days that differ?
+
+Yes. With Cotlet, your agent reads last month's Sales Report in Epos Now and the matching totals in QuickBooks or Xero, both signed in in your Cloud Browser, then lists each day where the two differ. It only reads, so nothing changes in either system.
+
+Ask your agent: "Compare last month's Epos Now Sales Report totals per day with QuickBooks and list every day where the two totals differ, with both amounts."
+
+As an API endpoint: Yes. Save the comparison as an endpoint in Cotlet and call it on the first of each month from n8n, Make, Zapier or a script.
+
+### Sales, stock and suppliers
+
+#### Can ChatGPT or Claude show the best sellers and slow movers per site in Epos Now?
+
+Yes. With Cotlet, your agent opens Sales by Product in your signed-in Back Office for each site, then lists the top 10 and bottom 10 products for the month with units and revenue. It only reads, so nothing changes in Epos Now.
+
+Ask your agent: "List the top 10 and bottom 10 Epos Now products by sales for each site this month, with units sold and revenue."
+
+As an API endpoint: Yes. Save the product list as an endpoint in Cotlet that returns JSON per site, and call it monthly from n8n, Make or Zapier.
+
+#### Can ChatGPT or Claude run a stock take list, find low stock in Epos Now and make a reorder list by supplier?
+
+Yes. With Cotlet, your agent opens Stock Take and the stock reports in your signed-in Back Office, lists products under their minimum level and groups the reorder list by supplier. Starting a stock take in Epos Now waits until you say yes.
+
+Ask your agent: "Start a stock take for the bar in Epos Now, list products under their minimum level and make a reorder list grouped by supplier."
+
+As an API endpoint: Yes. Save the low stock list as an endpoint in Cotlet and call it every Monday from n8n, Make, Zapier or a script to get the reorder list by email.
+
+#### Can ChatGPT or Claude list my open purchase orders and what I bought from each supplier in Epos Now?
+
+Yes. With Cotlet, your agent reads the open purchase orders and the Supplier Report in your signed-in Back Office, then gives you one list by supplier with what you bought last month. It only reads, so nothing is ordered or changed.
+
+Ask your agent: "List the open Epos Now purchase orders by supplier and show what we bought from each supplier last month, with totals."
+
+As an API endpoint: Yes. Save the supplier list as an endpoint in Cotlet and call it at each month's end from n8n, Make, Zapier or a script.
+
+### Menu and products
+
+#### Can ChatGPT or Claude add new menu items, options and prices in Epos Now?
+
+Partly. With Cotlet, your agent adds the new dishes with prices and Multiple Choice options in your signed-in Back Office and edits the prices on your list. A lunch price stays until you change it back, so it needs one run to switch on and one to switch off. Nothing changes until you say yes.
+
+Ask your agent: "Add three new dishes to Epos Now with prices and the extra options, and set lunch prices for Monday to Friday. Show me the list first."
+
+### Account and reporting
+
+#### Can ChatGPT or Claude check my Epos Now subscription billing, invoices and new charges?
+
+Yes. With Cotlet, your agent opens My account and Subscriptions in your signed-in Back Office, lists your invoices for the last 12 months, flags any new charge such as a payments fee and shows the contract end date. It only reads and pays nothing.
+
+Ask your agent: "List my Epos Now invoices for the last 12 months, any new charge such as a payments fee, and the contract end date."
+
+#### Can ChatGPT or Claude set up a reporting dashboard for me in Epos Now and send me the numbers every Monday?
+
+Partly. With Cotlet, your agent sets up the Dashboard in your signed-in Back Office with today's sales, card against cash and top products. Cotlet does not send mail itself, so the Monday numbers come from an endpoint. Nothing changes until you say yes.
+
+Ask your agent: "Set up my Epos Now Dashboard with today's sales, card against cash and top products, then give me those numbers."
+
+As an API endpoint: Yes. Save the numbers as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier to send them to you by email.
+
 ## Questions from Epos Now users
 
 **Does Epos Now have an API?**
