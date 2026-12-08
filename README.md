@@ -156,7 +156,7 @@ As an API endpoint: Yes. Save the supplier list as an endpoint in Cotlet and cal
 
 #### Can ChatGPT or Claude add new menu items, options and prices in Epos Now?
 
-Partly. With Cotlet, your agent adds the new dishes with prices and Multiple Choice options in your signed-in Back Office and edits the prices on your list. A lunch price stays until you change it back, so it needs one run to switch on and one to switch off. Nothing changes until you say yes.
+Yes. With Cotlet, your agent adds the new dishes with prices and Multiple Choice options in your signed-in Back Office and edits the prices on your list. A lunch price is switched on and off by an automation every day. Nothing is changed until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Add three new dishes to Epos Now with prices and the extra options, and set lunch prices for Monday to Friday. Show me the list first."
 
@@ -170,7 +170,7 @@ Ask your agent: "List my Epos Now invoices for the last 12 months, any new charg
 
 #### Can ChatGPT or Claude set up a reporting dashboard for me in Epos Now and send me the numbers every Monday?
 
-Partly. With Cotlet, your agent sets up the Dashboard in your signed-in Back Office with today's sales, card against cash and top products. Cotlet does not send mail itself, so the Monday numbers come from an endpoint. Nothing changes until you say yes.
+Yes. With Cotlet, your agent sets up the Dashboard in your signed-in Back Office with today's sales, card against cash and top products. An automation reads the numbers every Monday and emails them from your signed-in webmail. Nothing is sent until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Set up my Epos Now Dashboard with today's sales, card against cash and top products, then give me those numbers."
 
